@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaPlan | Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-icon">N</div>
+            <span>NovaPlan</span>
+        </div>
+        <a href="#pricing" class="nav-link">Pricing</a>
+    </nav>
+
+    <main>
+        <section class="pricing-section" id="pricing">
+
+            <div class="heading">
+                <span class="eyebrow">SIMPLE & TRANSPARENT</span>
+                <h1>Plans that grow <span>with you.</span></h1>
+                <p>Everything you need to work smarter, create faster, and achieve more.</p>
+            </div>
+
+            <!-- Billing Toggle -->
+            <div class="billing-toggle">
+                <button id="monthly" class="billing-btn active"
+                    aria-pressed="true">Monthly</button>
+
+                <button id="yearly" class="billing-btn"
+                    aria-pressed="false">Yearly</button>
+
+                <span class="save-badge">Save 20%</span>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="pricing-grid">
+
+                <!-- Starter -->
+                <article class="card starter-card">
+                    <div class="plan-top">
+                        <div class="plan-icon starter-icon">✦</div>
+                        <h2>Starter</h2>
+                        <p class="plan-description">Perfect for getting started.</p>
+                    </div>
+
+                    <div class="price-box">
+                        <div class="price-line">
+                            <span class="currency">₹</span>
+                            <span class="price"
+                                data-monthly="499"
+                                data-yearly="4790">499</span>
+                        </div>
+                        <p class="unit">per month</p>
+                    </div>
+
+                    <a href="#" class="plan-button starter-button">Get Started</a>
+
+                    <div class="features">
+                        <h3>What's included</h3>
+                        <ul>
+                            <li><span class="check">✓</span> 5 projects</li>
+                            <li><span class="check">✓</span> Basic analytics</li>
+                            <li><span class="check">✓</span> 1 GB storage</li>
+                            <li><span class="check">✓</span> Email support</li>
+                            <li><span class="check">✓</span> Core features</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Pro -->
+                <article class="card popular-card">
+
+                    <div class="popular-ribbon">MOST POPULAR</div>
+
+                    <div class="plan-top">
+                        <div class="plan-icon pro-icon">✧</div>
+                        <h2>Pro</h2>
+                        <p class="plan-description">For ambitious individuals.</p>
+                    </div>
+
+                    <div class="price-box">
+                        <div class="price-line">
+                            <span class="currency">₹</span>
+                            <span class="price"
+                                data-monthly="999"
+                                data-yearly="9590">999</span>
+                        </div>
+                        <p class="unit">per month</p>
+                    </div>
+
+                    <a href="#" class="plan-button pro-button">Upgrade to Pro</a>
+
+                    <div class="features">
+                        <h3>Everything in Starter, plus</h3>
+                        <ul>
+                            <li><span class="check">✓</span> Unlimited projects</li>
+                            <li><span class="check">✓</span> Advanced analytics</li>
+                            <li><span class="check">✓</span> 20 GB storage</li>
+                            <li><span class="check">✓</span> Priority support</li>
+                            <li><span class="check">✓</span> Team collaboration</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Team -->
+                <article class="card team-card">
+                    <div class="best-value-ribbon">BEST VALUE</div>
+
+                    <div class="plan-top">
+                        <div class="plan-icon team-icon">◇</div>
+                        <h2>Team</h2>
+                        <p class="plan-description">Built for growing teams.</p>
+                    </div>
+
+                    <div class="price-box">
+                        <div class="price-line">
+                            <span class="currency">₹</span>
+                            <span class="price"
+                                data-monthly="1999"
+                                data-yearly="19190">1999</span>
+                        </div>
+                        <p class="unit">per month</p>
+                    </div>
+
+                    <a href="#" class="plan-button team-button">Get Team Plan</a>
+
+                    <div class="features">
+                        <h3>Everything in Pro, plus</h3>
+                        <ul>
+                            <li><span class="check">✓</span> Unlimited members</li>
+                            <li><span class="check">✓</span> Team dashboard</li>
+                            <li><span class="check">✓</span> 100 GB storage</li>
+                            <li><span class="check">✓</span> Dedicated support</li>
+                            <li><span class="check">✓</span> Admin controls</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="bottom-note">
+                <span>✓</span> No hidden fees. Cancel anytime.
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 NovaPlan. Designed for productivity.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
